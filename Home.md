@@ -2,7 +2,7 @@
 ## Team (NAME - ID - GITHUB NAME)
 Charak Ali - 816036028 - ViokerGH  
 Keyonn Browne - 816039940  
-Kieron
+Kieron Seepersad - 816041436 - kieron-s
 
 ## Project Scope
 
