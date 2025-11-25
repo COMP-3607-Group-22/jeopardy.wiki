@@ -1,7 +1,7 @@
 # Introduction
 ## Team (NAME - ID - GITHUB NAME)
 Charak Ali - 816036028 - ViokerGH  
-Keyonn Browne - 816039940  
+Keyonn Browne - 816039940 - lifexpert0-beep  
 Kieron Seepersad - 816041436 - kieron-s
 
 ## Project Scope
