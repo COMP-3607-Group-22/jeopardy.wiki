@@ -22,6 +22,17 @@ For this project, we thought that Adapter, Command and Builder would be appropri
 
 # Implementation
 ## Instructions
+1. To start the game, run the main function
+2. Enter the name of the file that contains the game data, this should be located in the resources folder.
+3. Input how many players will be playing the game.
+4. Enter the names of the players playing the game.
+Player 1's Turn Starts
+5. Select a category from the ones posted in the command interface.
+6. Select a question from by selecting the dollar values posted.
+7. Answer the question utilizing A,B,C,D 
+Player Turn Iterates
+8. Repeat Steps 5-7 until all categories are exhausted.
+9. Game Terminates and Generates an Event Log and a Game Report file that can be found in resources. 
 ## File Format Details
 
 # Test Summary
