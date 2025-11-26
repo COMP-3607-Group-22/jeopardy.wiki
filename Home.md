@@ -42,7 +42,7 @@ Our Multi-Player Jeopardy Game was designed to follow all five SOLID principles 
 - GameEngine depends on the Logger interface, not the EventLogger implementation. <br>
 <br> This makes the system more flexible, testable, and resilient to change.
 # Class Diagram
-<img width="1981" height="1719" alt="COMP3607 Project Class Diagram drawio" src="https://github.com/user-attachments/assets/b89519e3-4814-4e44-bd04-16db4bc9cd72" />
+<img width="1134" height="970" alt="image" src="https://github.com/user-attachments/assets/2f7f7405-730a-4538-8666-7fcd4ae1a968" />
 
 # Implementation
 ## Instructions
