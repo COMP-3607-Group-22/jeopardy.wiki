@@ -34,7 +34,8 @@ For this project, we thought that Adapter, Command and Builder would be appropri
 8. Repeat Steps 5-7 until all categories are exhausted.
 9. Game Terminates and Generates an Event Log and a Game Report file that can be found in resources. 
 ## File Format Details
-
+**Game Data CSV Format**
+Case_ID,Player_ID,Activity,Timestamp,Category,Question_Value,Answer_Given,Result,Score_After_Play
 # Test Summary
 ## Test Suite
 ## Results
