@@ -50,17 +50,17 @@ Category,Value,Question,OptionA,OptionB,OptionC,OptionD,CorrectAnswer
         "CorrectAnswer": "A" <br>
     }
 ### **Game Data XML Format**
-```<JeopardyQuestions> <br>
-<QuestionItem> <br>
-<Category>Category</Category> <br>
-<Value>Value</Value> <br> 
-<QuestionText>Question Text</QuestionText> <br>
-<Options> <br>
-<OptionA>int num;</OptionA> <br>
-<OptionB>float num;</OptionB> <br>
-<OptionC>num int;</OptionC> <br>
-<OptionD>integer num;</OptionD> <br>
-</Options> <br>
+```<JeopardyQuestions> 
+<QuestionItem> 
+<Category>Category</Category> 
+<Value>Value</Value> 
+<QuestionText>Question Text</QuestionText> 
+<Options> 
+<OptionA>int num;</OptionA> 
+<OptionB>float num;</OptionB> 
+<OptionC>num int;</OptionC> 
+<OptionD>integer num;</OptionD> 
+</Options> 
 <CorrectAnswer>A</CorrectAnswer> <br>
 </QuestionItem> <br> 
 <JeopardyQuestions> <br> 
