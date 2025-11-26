@@ -107,11 +107,7 @@ Case ID, Players, Gameplay Summary (Turn, Question , Answer, Score after turn) ,
 **Total Tests** : 27
 
 ## Results
-
-<img width="949" height="600" alt="image" src="https://github.com/user-attachments/assets/ff0aac59-94bb-4709-b170-f095752ea546" />
-<img width="905" height="447" alt="image" src="https://github.com/user-attachments/assets/0f5906b8-d845-4da9-8f2d-14391d1b8c6b" />
-<img width="655" height="199" alt="image" src="https://github.com/user-attachments/assets/9c57826d-7401-4885-a0e3-0334bf08b0f6" />
-
+<img width="840" height="819" alt="image" src="https://github.com/user-attachments/assets/035cd1fc-93c7-4863-bed1-4d760894f89a" />
 
 # Demo Video Link
 https://youtu.be/_Y9IS0mJNAs
