@@ -95,12 +95,23 @@ Case ID, Players, Gameplay Summary (Turn, Question , Answer, Score after turn) ,
 # Test Summary
 ## Test Suite
 
-Total Test Classes : 8
-`CSVParserAdapteeTest`        3       CSV testing and missing files
+- `CSVParserAdapteeTest` — 3 tests (CSV parsing + missing files)  
+- `JSONParserAdapteeTest` — 3 tests (JSON parsing + missing files)  
+- `XMLParserAdapteeTest` — 3 tests (XML parsing + missing files)  
+- `GameplayTest` — 7 tests (turn rotation, question & category removal, game end)  
+- `ScoringTest` — 4 tests (correct/wrong answers, scoring)  
+- `ReportGenerationTest` — 2 tests (report content and final scores)  
+- `EventLoggingTest` — 3 tests (event log format and data)  
+- `MainTest` — 1 test (rigorous test)
                                      
-
+**Total Tests** : 28
 
 ## Results
+
+<img width="949" height="600" alt="image" src="https://github.com/user-attachments/assets/ff0aac59-94bb-4709-b170-f095752ea546" />
+<img width="905" height="447" alt="image" src="https://github.com/user-attachments/assets/0f5906b8-d845-4da9-8f2d-14391d1b8c6b" />
+<img width="655" height="199" alt="image" src="https://github.com/user-attachments/assets/9c57826d-7401-4885-a0e3-0334bf08b0f6" />
+
 
 # Demo Video Link
 https://youtu.be/_Y9IS0mJNAs
