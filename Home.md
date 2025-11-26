@@ -61,9 +61,9 @@ Category,Value,Question,OptionA,OptionB,OptionC,OptionD,CorrectAnswer
 <OptionC>num int;</OptionC> 
 <OptionD>integer num;</OptionD> 
 </Options> 
-<CorrectAnswer>A</CorrectAnswer> <br>
-</QuestionItem> <br> 
-<JeopardyQuestions> <br> 
+<CorrectAnswer>A</CorrectAnswer> 
+</QuestionItem> 
+<JeopardyQuestions> 
 ```
 ### Event Log (CSV) <br>
 Case_ID,Player_ID,Activity,Timestamp,Category,Question_Value,Answer_Given,Result,Score_After_Play
