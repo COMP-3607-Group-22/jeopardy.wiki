@@ -102,9 +102,8 @@ Case ID, Players, Gameplay Summary (Turn, Question , Answer, Score after turn) ,
 - `ScoringTest` — 4 tests (correct/wrong answers, scoring)  
 - `ReportGenerationTest` — 2 tests (report content and final scores)  
 - `EventLoggingTest` — 3 tests (event log format and data)  
-- `MainTest` — 1 test (rigorous test)
                                      
-**Total Tests** : 28
+**Total Tests** : 27
 
 ## Results
 
