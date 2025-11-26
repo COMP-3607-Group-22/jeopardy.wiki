@@ -6,6 +6,8 @@ Kieron Seepersad - 816041436 - kieron-s
 
 ## Project Scope
 
+This project develops a Java-based Multi-Player Jeopardy Game for 1–4 players on a single device. Players load game content from CSV, JSON, or XML files, select categories and question values, answer questions, and track scores while the system prevents repeated questions. All interactions are logged in a structured CSV for process mining, and a detailed summary report of gameplay is generated. The project demonstrates Object-Oriented Design, SOLID principles, design pattern implementation, automated testing, and professional documentation.
+
 # Design
 ## Design Patterns Justification
 For this project, we thought that Adapter, Command and Builder would be appropriate to get the task done as each solved a specific problem that would be encountered while building the system.
