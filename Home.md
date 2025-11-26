@@ -34,8 +34,41 @@ For this project, we thought that Adapter, Command and Builder would be appropri
 8. Repeat Steps 5-7 until all categories are exhausted.
 9. Game Terminates and Generates an Event Log and a Game Report file that can be found in resources. 
 ## File Format Details
-**Game Data CSV Format**
+### **Game Data CSV Format**
+Category,Value,Question,OptionA,OptionB,OptionC,OptionD,CorrectAnswer
+### **Game Data JSON Format**
+{
+        "Category": "Category", <br>
+        "Value": integer, <br>
+        "Question": "Question", <br>
+        "Options": { <br>
+            "A": "Option A", <br>
+            "B": "Option B", <br> 
+            "C": "Option C", <br>
+            "D": "Option D" <br>
+        }, <br>
+        "CorrectAnswer": "A" <br>
+    }
+### **Game Data XML Format**
+```<JeopardyQuestions> <br>
+<QuestionItem> <br>
+<Category>Category</Category> <br>
+<Value>Value</Value> <br> 
+<QuestionText>Question Text</QuestionText> <br>
+<Options> <br>
+<OptionA>int num;</OptionA> <br>
+<OptionB>float num;</OptionB> <br>
+<OptionC>num int;</OptionC> <br>
+<OptionD>integer num;</OptionD> <br>
+</Options> <br>
+<CorrectAnswer>A</CorrectAnswer> <br>
+</QuestionItem> <br> 
+<JeopardyQuestions> <br> 
+```
+### Event Log (CSV) <br>
 Case_ID,Player_ID,Activity,Timestamp,Category,Question_Value,Answer_Given,Result,Score_After_Play
+### Game Report
+Case ID, Players, Gameplay Summary (Turn, Question , Answer, Score after turn) , Final Score
 # Test Summary
 ## Test Suite
 ## Results
