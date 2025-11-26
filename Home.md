@@ -17,7 +17,30 @@ For this project, we thought that Adapter, Command and Builder would be appropri
 - Command Design Pattern was chosen as it was ideal for it's logging capabilities and it allowed us to model game actions such as selecting player count, answering questions etc. This modeling helped us decouple actions and make our code maintainable and flexible due to the modularity that the design pattern introduces.
 
 ## SOLID application
+Our Multi-Player Jeopardy Game was designed to follow all five SOLID principles to ensure maintainability, flexibility, and ease of extension. Below are some examples of us maintaining SOLID but it is not just limited to these examples. <br>
 
+### Single Responsibility Principle (SRP) <br>
+- The FileParser hierarchy only handles file reading/parsing 
+- Game Engine manages the turn based gameplay logic 
+- Event Logger writes process-mining formatted log entries  
+ <br>This separation prevents classes from becoming overly complex and makes each component easier to test and modify.
+### Open/Closed Principle (OCP)
+
+- The FileParser interface allows adding new file formats (e.g., YAMLParser) without modifying existing parsers.
+- New question types or scoring rules can be introduced by subclassing or injecting new strategies. <br>
+<br>This allows future expansion without breaking working functionality.
+### Liskov Substitution Principle (LSP) <br>
+- All parsers inherit from FileParser, and the GameEngine does not need to know which specific parser is being used.
+- Player objects can be handled uniformly regardless of internal differences. <br>
+<br>This ensures components remain interchangeable and consistent.
+### Interface Segregation Principle (ISP) <br> 
+-  FileParser defines only one responsibility: parse()
+-  Logger provides only logEvent() <br>
+<br>Classes do not depend on methods they do not use, reducing bloat and making components easier to implement and mock for testing.
+### Dependency Inversion Principle (DIP) <br>
+- The GameEngine depends on FileParser, not CSVParser/JSONParser/XMLParser.
+- GameEngine depends on the Logger interface, not the EventLogger implementation. <br>
+<br> This makes the system more flexible, testable, and resilient to change.
 # Class Diagram
 
 # Implementation
