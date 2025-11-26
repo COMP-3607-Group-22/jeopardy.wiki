@@ -94,10 +94,10 @@ Case_ID,Player_ID,Activity,Timestamp,Category,Question_Value,Answer_Given,Result
 Case ID, Players, Gameplay Summary (Turn, Question , Answer, Score after turn) , Final Score
 # Test Summary
 ## Test Suite
-| Test Classes           |  no. of Tests  |  Purpose
-------------------------------------------------------------------------------------------------
-| `CSVParserAdapteeTest` |       3        |  CSV testing and missing files
-|                        |                |
+
+Total Test Classes : 8
+`CSVParserAdapteeTest`        3       CSV testing and missing files
+                                     
 
 
 ## Results
