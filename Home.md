@@ -122,11 +122,10 @@ Case ID, Players, Gameplay Summary (Turn, Question , Answer, Score after turn) ,
 | Should I/O logic be separate from business logic for SOLID reasons?  | No code; explanation                                                   | 17/11/25   | Keyonn B.    |
 | Write a function that can handle turn logic                          | GameEngine.nextPlayerTurn() function in code                           | 22/11/25   | Keyonn B.    |
 | Why is selectCategory() throwing an error when a players' turn ends? | No code; explanation                                                   | 26/11/25   | Keyonn B.    |
-|                                                                      |                                                                        |            |              |
-|                                                                      |                                                                        |            |              |
-|                                                                      |                                                                        |            |              |
-|                                                                      |                                                                        |            |              |
-|                                                                      |                                                                        |            |              |
+| How to use .currentCategory even though it is private ?              | Showed reflection based testing and java.lang.reflect.Field            | 26/11/25   | Kieron S.    |
+|  categoryRemovedWhenEmpty() is asserting wrong                       | No Code; Explained logical error in if statements                      | 26/11/25   | Kieron S.    |
+| How do i run a specific test from terminal ?                         | No Code; Learned mvn test -Dtest=ClassName                             | 25/11/26   | Kieron S.    |
+| Why is CategoryManger constructor not working ?                      | added getQuestions().addAll()                                          | 26/11/25   | Kieron S.    |
 
 It is worth noting that AI was not used much by our group except as a last resort.
 
