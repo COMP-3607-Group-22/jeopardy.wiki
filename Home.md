@@ -112,16 +112,21 @@ Case ID, Players, Gameplay Summary (Turn, Question , Answer, Score after turn) ,
 <img width="840" height="819" alt="image" src="https://github.com/user-attachments/assets/035cd1fc-93c7-4863-bed1-4d760894f89a" />
 
 # AI Logging
-| AI Prompt | Code Generated | Dates Used | Group Member |
-|----------|----------|----------|
-| What error checking should be considered for file parsing? | No code; List of Exceptions to consider | 15/11/25 | Charak A. |
-| Why is the XMLParserAdaptee.parse() function not working properly?  | Current function in XMLParserAdaptee | 15/11/25 | Charak A. |
-| Why is all the @return javadoc tags erroring? | No code; @return tags needed explicit definitions for specific objects | 24/11/25 | Charak A. |
-| What is wrong with my generateEventLog() function? | Current function in GameTermination | 26/11/25 | Charak A. |
-| Row 1 Col 1 | Row 1 Col 2 | Row 1 Col 3 | Keyonn B. |
-| Row 1 Col 1 | Row 1 Col 2 | Row 1 Col 3 | Keyonn B. |
-| Write a function that can handle turn logic | GameEngine.nextPlayerTurn() function in code | 22/11/25 | Keyonn B. |
-| Row 1 Col 1 | Row 1 Col 2 | Row 1 Col 3 | Keyonn B. |
+| AI Prompt                                                            | Code Generated                                                         | Dates Used | Group Member |
+|----------------------------------------------------------------------|------------------------------------------------------------------------|------------|--------------|
+| What error checking should be considered for file parsing?           | No code; List of Exceptions to consider                                | 15/11/25   | Charak A.    |
+| Why is the XMLParserAdaptee.parse() function not working properly?   | Current function in XMLParserAdaptee                                   | 15/11/25   | Charak A.    |
+| Why is all the @return javadoc tags erroring?                        | No code; @return tags needed explicit definitions for specific objects | 24/11/25   | Charak A.    |
+| What is wrong with my generateEventLog() function?                   | Current function in GameTermination                                    | 26/11/25   | Charak A.    |
+| How can I enable logging of my commands in GameInvoker               | No code; explanation                                                   | 15/11/25   | Keyonn B.    |
+| Should I/O logic be separate from business logic for SOLID reasons?  | No code; explanation                                                   | 17/11/25   | Keyonn B.    |
+| Write a function that can handle turn logic                          | GameEngine.nextPlayerTurn() function in code                           | 22/11/25   | Keyonn B.    |
+| Why is selectCategory() throwing an error when a players' turn ends? | No code; explanation                                                   | 26/11/25   | Keyonn B.    |
+|                                                                      |                                                                        |            |              |
+|                                                                      |                                                                        |            |              |
+|                                                                      |                                                                        |            |              |
+|                                                                      |                                                                        |            |              |
+|                                                                      |                                                                        |            |              |
 
 It is worth noting that AI was not used much by our group except as a last resort.
 
