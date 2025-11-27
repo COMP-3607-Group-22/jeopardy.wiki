@@ -41,8 +41,10 @@ Our Multi-Player Jeopardy Game was designed to follow all five SOLID principles 
 - The GameEngine depends on FileParser, not CSVParser/JSONParser/XMLParser.
 - GameEngine depends on the Logger interface, not the EventLogger implementation. <br>
 <br> This makes the system more flexible, testable, and resilient to change.
+
 # Class Diagram
 <img width="1134" height="970" alt="image" src="https://github.com/user-attachments/assets/2f7f7405-730a-4538-8666-7fcd4ae1a968" />
+[Link](https://drive.google.com/file/d/1kqbZFJ-Izs6oMB9RP96BBgDBJJilse6s/view)
 
 # Implementation
 ## Instructions
@@ -108,6 +110,20 @@ Case ID, Players, Gameplay Summary (Turn, Question , Answer, Score after turn) ,
 
 ## Results
 <img width="840" height="819" alt="image" src="https://github.com/user-attachments/assets/035cd1fc-93c7-4863-bed1-4d760894f89a" />
+
+# AI Logging
+| AI Prompt | Code Generated | Dates Used | Group Member |
+|----------|----------|----------|
+| What error checking should be considered for file parsing? | No code; List of Exceptions to consider | 15/11/25 | Charak A. |
+| Why is the XMLParserAdaptee.parse() function not working properly?  | Current function in XMLParserAdaptee | 15/11/25 | Charak A. |
+| Why is all the @return javadoc tags erroring? | No code; @return tags needed explicit definitions for specific objects | 24/11/25 | Charak A. |
+| What is wrong with my generateEventLog() function? | Current function in GameTermination | 26/11/25 | Charak A. |
+| Row 1 Col 1 | Row 1 Col 2 | Row 1 Col 3 | Keyonn B. |
+| Row 1 Col 1 | Row 1 Col 2 | Row 1 Col 3 | Keyonn B. |
+| Write a function that can handle turn logic | GameEngine.nextPlayerTurn() function in code | 22/11/25 | Keyonn B. |
+| Row 1 Col 1 | Row 1 Col 2 | Row 1 Col 3 | Keyonn B. |
+
+It is worth noting that AI was not used much by our group except as a last resort.
 
 # Demo Video Link
 https://youtu.be/_Y9IS0mJNAs
